@@ -58,4 +58,4 @@ Se pueden realizar otras, pero cuidado!!! es responsabilidad del Arquitecto fina
 
 ## Donde consultar las mejoras
 
-En el la pestaña de projects en github [aquí](https://github.com/dpb-upm/pruebareadme/projects/1) aparecerá el listado de tickets que tendra cada programador.
+En el la pestaña de projects en github [aquí](https://github.com/dpb-upm/IWVG.SwC.DanielPerez/projects/1) aparecerá el listado de tickets que tendra cada programador.
