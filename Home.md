@@ -25,24 +25,6 @@ El proyecto consta de diferentes clases, que son:
 3. Incluir métodos para sumar y restar fracciones
 Se pueden realizar otras, pero cuidado!!! es responsabilidad del Arquitecto finalizar la ampliación del proyecto :-o.
 
-## Futuras mejoras del proyecto (no hacer por ahora)
-
-### Clase Point
-1. Limitar los límites posibles: 0..100, -10..+10 ...
-2. Poder modificar las coordenadas
-
-### Clase User
-1. Incluir métodos con otras formas de presentar el nombre completo
-2. Permitir nombres compuestos, separados por blancos y controlar las mayúsculas y minúsculas
-
-### Clase DecimalCollection
-1. Incluir método multiply. El método devolverá la multiplicación de todos los números de la colección.
-2. Incluir método average. El método devolverá la media del total de números de la colección.
-
-### Clase Fraction
-1. Incluir el método isEquivalente. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
-2. Incluir métodos para multiplicar y dividir fracciones.
-
 ## Como realizar las mejoras
 
 1. Se asignarán [tickets/issues](https://github.com/dpb-upm/IWVG.SwC.DanielPerez/issues) a cada programador/a.
