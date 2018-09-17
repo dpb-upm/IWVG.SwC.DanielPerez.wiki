@@ -22,7 +22,7 @@ El proyecto consta de diferentes clases, que son:
 ### Clase Fraction
 1. Incluir métodos como isPropia e isImpropia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
 2. Incluir métodos para comparar fracciones: mayor, menor
-3. Incluir métodos para sumar, restar, multiplicar o dividir fracciones
+3. Incluir métodos para sumar y restar fracciones
 Se pueden realizar otras, pero cuidado!!! es responsabilidad del Arquitecto finalizar la ampliación del proyecto :-o.
 
 ## Futuras mejoras del proyecto (no hacer por ahora)
@@ -41,6 +41,7 @@ Se pueden realizar otras, pero cuidado!!! es responsabilidad del Arquitecto fina
 
 ### Clase Fraction
 1. Incluir el método isEquivalente. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
+2. Incluir métodos para multiplicar y dividir fracciones.
 
 ## Como realizar las mejoras
 
