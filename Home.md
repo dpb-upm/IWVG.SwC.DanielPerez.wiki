@@ -29,7 +29,7 @@ Se pueden realizar otras, pero cuidado!!! es responsabilidad del Arquitecto fina
 
 1. Se asignarán [tickets/issues](https://github.com/dpb-upm/IWVG.SwC.DanielPerez/issues) a cada programador/a.
 
-2. El/La programador/a deberá mover el ticket/issue en el tablero [kanban](https://github.com/dpb-upm/IWVG.SwC.DanielPerez/projects/1) para ver que con que está cada programador.
+2. El/La programador/a deberá mover el ticket/issue en el tablero [kanban](https://github.com/dpb-upm/IWVG.SwC.DanielPerez/projects/1) para ver que con que está cada programador/a.
 
 3. El/La programador/a se creará una rama nueva llamada issue#numero_ticket, donde realizará los oportunos commits. Éstas nuevas ramas partirán de develop.
 
@@ -41,6 +41,6 @@ Se pueden realizar otras, pero cuidado!!! es responsabilidad del Arquitecto fina
 
 5. No olvidar cerrar el ticket/issue en el tablero para que el arquitecto sepa que se ha terminado la tarea.
 
-## Donde consultar las mejoras
+## Donde gestionar las mejoras
 
-En el la pestaña de projects en github [aquí](https://github.com/dpb-upm/IWVG.SwC.DanielPerez/projects/1) aparecerá el listado de tickets que tendra cada programador.
+Desde la pestaña de projects en github [aquí](https://github.com/dpb-upm/IWVG.SwC.DanielPerez/projects/1) aparecerá el listado de tickets que tendra cada programador/a.
