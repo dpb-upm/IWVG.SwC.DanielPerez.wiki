@@ -51,6 +51,8 @@ Se pueden realizar otras, pero cuidado!!! es responsabilidad del Arquitecto fina
 
 3. El/La programador/a se creará una rama nueva llamada issue#numero_ticket, donde realizará los oportunos commits. Éstas nuevas ramas partirán de develop.
 
+**NOTA: Todas las nuevas funcionalidades deben llevar su Test oportunos. Tienen que pasar la prueba antes de mergear a develp.**
+
 3. Una vez terminada la mejora, hacer un fetch o pull de la rama develop para comprobar si hay cambios y, habrá que hacer un merge de la rama develop a la issue de cada progamador/a (para evitar posibles conflictos en la rama develop en el futuro).
 
 4. Una vez hecho esto, se hará un merge de la issue a develop para que se combinen todos los cambios.
