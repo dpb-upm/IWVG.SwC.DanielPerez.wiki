@@ -17,7 +17,7 @@ El proyecto consta de diferentes clases, que son:
 1. Se creará un metodo llamado upper, el cual devolverá el nombre completo en mayúsculas.
 
 ### Clase DecimalCollection
-1. Incluir método lower. El método devolverá el número mas pequeño de la colección.
+1. Incluir método lowest. El método devolverá el número mas pequeño de la colección.
 
 ### Clase Fraction
 1. Incluir métodos como isPropia e isImpropia. 
