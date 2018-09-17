@@ -11,7 +11,7 @@ El proyecto consta de diferentes clases, que son:
 ## Mejoras del proyecto
 
 ### Clase Point
-1. Aumentar a una tercera coordenada toda la clase
+1. Aumentar a una tercera coordenada toda la clase, para que se pueda trabajar con la nueva coordenada llamada "z".
 
 ### Clase User
 1. Se creará un metodo llamado upper, el cual devolverá el nombre completo en mayúsculas.
