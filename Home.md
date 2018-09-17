@@ -20,10 +20,15 @@ El proyecto consta de diferentes clases, que son:
 1. Incluir método lower. El método devolverá el número mas pequeño de la colección.
 
 ### Clase Fraction
-1. Incluir métodos como isPropia e isImpropia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
-2. Incluir métodos para comparar fracciones: mayor, menor
+1. Incluir métodos como isPropia e isImpropia. 
+
+- Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
+
+2. Incluir métodos para comparar si una fracción es menor y/o mayor.
+
 3. Incluir métodos para sumar y restar fracciones
-Se pueden realizar otras, pero cuidado!!! es responsabilidad del Arquitecto finalizar la ampliación del proyecto :-o.
+
+- Para sumar o restar en primer lugar se reducen los denominadores a común denominador, y se suman o se restan los numeradores de las fracciones equivalentes obtenidas.
 
 ## Como realizar las mejoras
 
