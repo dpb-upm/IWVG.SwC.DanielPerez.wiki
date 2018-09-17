@@ -45,7 +45,7 @@ Se pueden realizar otras, pero cuidado!!! es responsabilidad del Arquitecto fina
 
 ## Como realizar las mejoras
 
-1. Se asignarán tickets (issues) a cada programador/a.
+1. Se asignarán [tickets/issues](https://github.com/dpb-upm/IWVG.SwC.DanielPerez/issues) a cada programador/a.
 
 2. El/La programador/a deberá mover el ticket/issue en el tablero [kanban](https://github.com/dpb-upm/IWVG.SwC.DanielPerez/projects/1) para ver que con que está cada programador.
 
