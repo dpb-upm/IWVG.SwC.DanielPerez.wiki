@@ -24,11 +24,9 @@ El proyecto consta de diferentes clases, que son:
 
 - Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
 
-2. Incluir métodos para comparar si una fracción es menor y/o mayor.
+2. Incluir métodos para comparar si una fracción es menor que otra.
 
-3. Incluir métodos para sumar y restar fracciones
-
-- Para sumar o restar en primer lugar se reducen los denominadores a común denominador, y se suman o se restan los numeradores de las fracciones equivalentes obtenidas.
+3. Incluir métodos para comparar si una fracción es mayor que otra.
 
 ## Como realizar las mejoras
 
