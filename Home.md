@@ -1,4 +1,15 @@
 # Práctica de Software Colaborativo
+
+## Integrantes del proyecto
+
+* Arquitecto
+    1. Daniel Pérez
+
+* Programadores
+    1. Angélica Guamán
+    2. Rosario Orbezo
+    3. Roberto Martín
+
 ## Descripción del proyecto
 
 El proyecto consta de diferentes clases, que son:
