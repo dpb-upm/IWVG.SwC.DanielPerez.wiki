@@ -37,7 +37,11 @@ El proyecto consta de diferentes clases, que son:
 
 2. Incluir métodos para comparar si una fracción es menor que otra.
 
+Para ello, se puede saber si una fracción es menor que otra cuando, al dividir el numerador entre el denominador, el resultado es menor que al dividir la otra fracción.
+
 3. Incluir métodos para comparar si una fracción es mayor que otra.
+
+Para ello, se puede saber si una fracción es menor que otra cuando, al dividir el numerador entre el denominador, el resultado es mayor que al dividir la otra fracción.
 
 ## Como realizar las mejoras
 
